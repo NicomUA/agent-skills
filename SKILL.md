@@ -19,6 +19,12 @@ model-selection:
 7. Ask whether documentation needs updating; if so, delegate documentation authoring to a low-tier coding model, then require another high-tier review and low-tier verification.
 8. After the documentation decision and any resulting review and verification, summarize the changes and validation, and propose a commit message using Conventional Commits (`type(scope): description`, with an optional scope). Do not create a commit unless the user explicitly requests one.
 
+## Skill dependencies
+
+- Required: `caveman` and `ponytail`. Install these skills separately before using this workflow.
+- Optional: `grill-me`, used to clarify unclear requirements. If unavailable, ask the user focused questions instead.
+- Applicable project-specific skills and `AGENTS.md` instructions depend on the target project.
+
 ## Model selection
 
 - Use a high-tier model, such as Sol or Opus, for planning and code review, including interpreting findings. Use a mid-tier model, such as Terra or Sonnet, for substantive implementation and substantive fixes after review. Test authoring and documentation authoring are explicit exceptions delegated to a low-tier model, as specified in steps 6 and 7. Use a low-tier model, such as Luna, Haiku, DeepSeek Flash, GPT-4.1 mini, Gemini Flash-Lite, or an equivalent low-tier model, for all verification (tests, builds, lint, and formatting checks) and verification reporting, file parsing in every phase, and small text-only edits and fixes. Model names are examples only and depend on availability. Always use the appropriate tier for each task; file parsing delegation applies even during planning and review.
