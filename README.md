@@ -3,6 +3,7 @@
 Reusable skills for coding agents:
 
 - **feature-delivery** — plan and deliver features with approval and review.
+- **pr-merge** — create a PR/MR, wait for GitHub/GitLab checks, and merge.
 - **strict-review** — review changes and report findings without modifying code.
 
 Install with:
