@@ -40,7 +40,9 @@ immediately for any genuine blocker, required user decision, or permission gate.
    - GitHub: `gh pr create --base <default-branch> --head <branch> ...`
    - GitLab: `glab mr create --target-branch <default-branch> --source-branch <branch> ...`
    Keep the description accurate and based only on information supplied by the
-   user or present in the change.
+   user or present in the change. When an issue number is provided, reference
+   it in the PR/MR description (for example, `Closes #<number>` or following
+   the repository template).
 4. Wait until all required status checks / CI pipelines complete for the
    latest PR/MR head:
    - GitHub: `gh pr checks <number> --watch`
