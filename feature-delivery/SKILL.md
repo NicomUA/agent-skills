@@ -10,7 +10,7 @@ model-selection:
 
 # Feature workflow
 
-1. Load and follow the `caveman` and `ponytail` skills, along with applicable `AGENTS.md` instructions and project-specific skills.
+1. Always start from the latest `main`/`master` branch before planning or making changes. Load and follow the `caveman` and `ponytail` skills, along with applicable `AGENTS.md` instructions and project-specific skills.
 2. Delegate file parsing to a low-tier model in every phase, including planning and review. Inspect relevant code and constraints through that delegation. If requirements are unclear, load and follow `grill-me` to clarify them. If it is unavailable, ask the user focused questions instead of guessing.
 3. Present a concise plan covering the intended changes, affected areas, planned TDD tests, and validation. Stop and wait for explicit user approval before making any changes.
 4. After approval, follow TDD (skip only when the user opts out or the change has no testable logic, such as pure copy/docs/config). If the scope changes materially, present the revised plan and wait for approval again:
